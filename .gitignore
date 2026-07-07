@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# PHP
+*.log
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Environment
+.env
+.env.local
+
+# XAMPP / local server
+/logs/

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 267" width="400" height="267" role="img" aria-label="Islamic home loan UAE Murabaha 2025">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3A2A"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="267" fill="url(#bg)"/>
+  <circle cx="340" cy="50" r="120" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+  <circle cx="340" cy="50" r="75"  fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <g fill="rgba(255,255,255,0.12)">
+    <circle cx="30" cy="45" r="2.5"/><circle cx="55" cy="45" r="2.5"/><circle cx="80" cy="45" r="2.5"/>
+    <circle cx="30" cy="70" r="2.5"/><circle cx="55" cy="70" r="2.5"/><circle cx="80" cy="70" r="2.5"/>
+    <circle cx="30" cy="95" r="2.5"/><circle cx="55" cy="95" r="2.5"/><circle cx="80" cy="95" r="2.5"/>
+  </g>
+  <!-- Mosque-style house / dome roof -->
+  <!-- Main house body -->
+  <rect x="158" y="136" width="84" height="52" rx="2" fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.50)" stroke-width="1.5"/>
+  <!-- Center dome -->
+  <ellipse cx="200" cy="136" rx="26" ry="22" fill="rgba(255,255,255,0.65)"/>
+  <!-- Side arches -->
+  <path d="M 158 153 Q 168 136 178 153" fill="rgba(255,255,255,0.40)"/>
+  <path d="M 222 153 Q 232 136 242 153" fill="rgba(255,255,255,0.40)"/>
+  <!-- Door (arched) -->
+  <path d="M 190 188 L 190 165 Q 190 157 200 157 Q 210 157 210 165 L 210 188" fill="rgba(255,255,255,0.62)"/>
+  <!-- Minaret left -->
+  <rect x="144" y="115" width="10" height="62" rx="2" fill="rgba(255,255,255,0.40)"/>
+  <ellipse cx="149" cy="115" rx="7" ry="5" fill="rgba(255,255,255,0.65)"/>
+  <!-- Minaret right -->
+  <rect x="246" y="115" width="10" height="62" rx="2" fill="rgba(255,255,255,0.40)"/>
+  <ellipse cx="251" cy="115" rx="7" ry="5" fill="rgba(255,255,255,0.65)"/>
+  <!-- Crescent moon (top right) -->
+  <path d="M 290 72 A 28 28 0 1 1 290 128 A 18 18 0 1 0 290 72 Z" fill="rgba(255,255,255,0.75)"/>
+  <!-- Star next to crescent -->
+  <polygon points="316,88 319,98 329,98 321,104 324,114 316,108 308,114 311,104 303,98 313,98" fill="rgba(255,255,255,0.70)"/>
+  <!-- Ground line -->
+  <line x1="136" y1="188" x2="264" y2="188" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+  <!-- Bottom bar -->
+  <rect x="0" y="218" width="400" height="49" fill="rgba(0,0,0,0.28)"/>
+  <text x="22" y="249" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Finora<tspan fill="rgba(255,255,255,0.55)">group</tspan></text>
+  <text x="378" y="249" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="500" fill="rgba(255,255,255,0.55)" letter-spacing="1">HOME FINANCE</text>
+</svg>

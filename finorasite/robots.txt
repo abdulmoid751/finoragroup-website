@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+Disallow: /includes/
+Disallow: /process-enquiry.php
+Disallow: /newsletter-subscribe.php
+Disallow: /?*
+
+Sitemap: https://finoragroup.ae/sitemap.xml

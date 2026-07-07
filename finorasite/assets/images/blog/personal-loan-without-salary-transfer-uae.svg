@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 267" width="400" height="267" role="img" aria-label="Personal loan without salary transfer UAE">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="267" fill="url(#bg)"/>
+  <circle cx="345" cy="52" r="118" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+  <circle cx="345" cy="52" r="72"  fill="none" stroke="rgba(255,255,255,0.10)" stroke-width="1.5"/>
+  <g fill="rgba(255,255,255,0.13)">
+    <circle cx="30" cy="45" r="2.5"/><circle cx="55" cy="45" r="2.5"/><circle cx="80" cy="45" r="2.5"/>
+    <circle cx="30" cy="70" r="2.5"/><circle cx="55" cy="70" r="2.5"/><circle cx="80" cy="70" r="2.5"/>
+    <circle cx="30" cy="95" r="2.5"/><circle cx="55" cy="95" r="2.5"/><circle cx="80" cy="95" r="2.5"/>
+  </g>
+  <!-- Cash stack -->
+  <rect x="154" y="150" width="92" height="14" rx="3" fill="rgba(255,255,255,0.18)"/>
+  <rect x="157" y="136" width="92" height="14" rx="3" fill="rgba(255,255,255,0.26)"/>
+  <rect x="160" y="122" width="92" height="14" rx="3" fill="rgba(255,255,255,0.34)"/>
+  <!-- Top banknote -->
+  <rect x="163" y="98" width="92" height="60" rx="7" fill="rgba(255,255,255,0.55)" stroke="rgba(255,255,255,0.70)" stroke-width="1"/>
+  <!-- Note lines -->
+  <line x1="178" y1="114" x2="242" y2="114" stroke="rgba(30,58,138,0.5)" stroke-width="2"/>
+  <line x1="178" y1="124" x2="232" y2="124" stroke="rgba(30,58,138,0.3)" stroke-width="1.5"/>
+  <line x1="178" y1="132" x2="237" y2="132" stroke="rgba(30,58,138,0.2)" stroke-width="1.5"/>
+  <!-- Coin circle on note -->
+  <circle cx="186" cy="143" r="11" fill="rgba(30,58,138,0.15)" stroke="rgba(30,58,138,0.35)" stroke-width="1.5"/>
+  <text x="186" y="147" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="rgba(30,58,138,0.55)">$</text>
+  <!-- Checkmark circle -->
+  <circle cx="284" cy="108" r="24" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.65)" stroke-width="2"/>
+  <polyline points="272,108 281,118 298,98" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Bottom bar -->
+  <rect x="0" y="218" width="400" height="49" fill="rgba(0,0,0,0.28)"/>
+  <text x="22" y="249" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Finora<tspan fill="rgba(255,255,255,0.55)">group</tspan></text>
+  <text x="378" y="249" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="500" fill="rgba(255,255,255,0.55)" letter-spacing="1">PERSONAL FINANCE</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 267" width="400" height="267" role="img" aria-label="Home loan UAE for expats 2025">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#881337"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="267" fill="url(#bg)"/>
+  <circle cx="340" cy="52" r="118" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+  <circle cx="340" cy="52" r="72"  fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <g fill="rgba(255,255,255,0.13)">
+    <circle cx="30" cy="45" r="2.5"/><circle cx="55" cy="45" r="2.5"/><circle cx="80" cy="45" r="2.5"/>
+    <circle cx="30" cy="70" r="2.5"/><circle cx="55" cy="70" r="2.5"/><circle cx="80" cy="70" r="2.5"/>
+    <circle cx="30" cy="95" r="2.5"/><circle cx="55" cy="95" r="2.5"/><circle cx="80" cy="95" r="2.5"/>
+  </g>
+  <!-- House roof -->
+  <polygon points="154,130 200,90 246,130" fill="rgba(255,255,255,0.80)"/>
+  <!-- House chimney -->
+  <rect x="228" y="100" width="10" height="28" rx="2" fill="rgba(255,255,255,0.55)"/>
+  <!-- House body -->
+  <rect x="162" y="130" width="76" height="58" rx="2" fill="rgba(255,255,255,0.25)" stroke="rgba(255,255,255,0.50)" stroke-width="1.5"/>
+  <!-- Door -->
+  <rect x="191" y="153" width="18" height="35" rx="4" fill="rgba(255,255,255,0.65)"/>
+  <!-- Door knob -->
+  <circle cx="206" cy="172" r="2" fill="rgba(136,19,55,0.60)"/>
+  <!-- Windows -->
+  <rect x="170" y="138" width="20" height="18" rx="2" fill="rgba(255,255,255,0.55)"/>
+  <rect x="210" y="138" width="20" height="18" rx="2" fill="rgba(255,255,255,0.55)"/>
+  <!-- Window cross -->
+  <line x1="180" y1="138" x2="180" y2="156" stroke="rgba(136,19,55,0.35)" stroke-width="1"/>
+  <line x1="170" y1="147" x2="190" y2="147" stroke="rgba(136,19,55,0.35)" stroke-width="1"/>
+  <line x1="220" y1="138" x2="220" y2="156" stroke="rgba(136,19,55,0.35)" stroke-width="1"/>
+  <line x1="210" y1="147" x2="230" y2="147" stroke="rgba(136,19,55,0.35)" stroke-width="1"/>
+  <!-- Globe/expat icon -->
+  <circle cx="285" cy="118" r="26" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.60)" stroke-width="1.5"/>
+  <ellipse cx="285" cy="118" rx="10" ry="26" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+  <line x1="259" y1="118" x2="311" y2="118" stroke="rgba(255,255,255,0.45)" stroke-width="1"/>
+  <path d="M265,103 Q285,96 305,103" fill="none" stroke="rgba(255,255,255,0.40)" stroke-width="1"/>
+  <path d="M265,133 Q285,140 305,133" fill="none" stroke="rgba(255,255,255,0.40)" stroke-width="1"/>
+  <!-- Ground line -->
+  <line x1="145" y1="188" x2="255" y2="188" stroke="rgba(255,255,255,0.28)" stroke-width="1.5"/>
+  <!-- Bottom bar -->
+  <rect x="0" y="218" width="400" height="49" fill="rgba(0,0,0,0.28)"/>
+  <text x="22" y="249" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Finora<tspan fill="rgba(255,255,255,0.55)">group</tspan></text>
+  <text x="378" y="249" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="500" fill="rgba(255,255,255,0.55)" letter-spacing="1">HOME FINANCE</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 267" width="400" height="267" role="img" aria-label="Working capital finance UAE">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="267" fill="url(#bg)"/>
+  <circle cx="338" cy="50" r="120" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+  <circle cx="338" cy="50" r="74"  fill="none" stroke="rgba(255,255,255,0.09)" stroke-width="1.5"/>
+  <g fill="rgba(255,255,255,0.13)">
+    <circle cx="30" cy="45" r="2.5"/><circle cx="55" cy="45" r="2.5"/><circle cx="80" cy="45" r="2.5"/>
+    <circle cx="30" cy="70" r="2.5"/><circle cx="55" cy="70" r="2.5"/><circle cx="80" cy="70" r="2.5"/>
+    <circle cx="30" cy="95" r="2.5"/><circle cx="55" cy="95" r="2.5"/><circle cx="80" cy="95" r="2.5"/>
+  </g>
+  <!-- Circular cycle ring -->
+  <circle cx="200" cy="138" r="52" fill="none" stroke="rgba(255,255,255,0.30)" stroke-width="3" stroke-dasharray="8,4"/>
+  <!-- Cycle arrows (4 directional arrows around the ring) -->
+  <!-- Top arrow (rightward) -->
+  <polygon points="218,88 228,82 228,94" fill="rgba(255,255,255,0.80)"/>
+  <!-- Right arrow (downward) -->
+  <polygon points="251,152 257,162 245,162" fill="rgba(255,255,255,0.80)"/>
+  <!-- Bottom arrow (leftward) -->
+  <polygon points="182,187 172,181 172,193" fill="rgba(255,255,255,0.80)"/>
+  <!-- Left arrow (upward) -->
+  <polygon points="149,122 143,112 155,112" fill="rgba(255,255,255,0.80)"/>
+  <!-- Center coins stack -->
+  <ellipse cx="200" cy="148" rx="22" ry="8" fill="rgba(255,255,255,0.30)"/>
+  <ellipse cx="200" cy="140" rx="22" ry="8" fill="rgba(255,255,255,0.40)"/>
+  <ellipse cx="200" cy="132" rx="22" ry="8" fill="rgba(255,255,255,0.55)"/>
+  <ellipse cx="200" cy="126" rx="22" ry="8" fill="rgba(255,255,255,0.70)"/>
+  <text x="200" y="130" text-anchor="middle" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="700" fill="rgba(120,53,15,0.70)">AED</text>
+  <!-- Bottom bar -->
+  <rect x="0" y="218" width="400" height="49" fill="rgba(0,0,0,0.28)"/>
+  <text x="22" y="249" font-family="system-ui,-apple-system,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Finora<tspan fill="rgba(255,255,255,0.55)">group</tspan></text>
+  <text x="378" y="249" text-anchor="end" font-family="system-ui,-apple-system,sans-serif" font-size="11" font-weight="500" fill="rgba(255,255,255,0.55)" letter-spacing="1">BUSINESS FINANCE</text>
+</svg>

@@ -1,0 +1,71 @@
+Options -Indexes
+
+RewriteEngine On
+
+# ------------------------------------------------------------------
+# HTTPS enforcement — production domain only (finoragroup.ae)
+# No redirect on local dev hostnames (finora, localhost, etc.)
+# ------------------------------------------------------------------
+RewriteCond %{HTTP_HOST} ^(www\.)?finoragroup\.ae$ [NC]
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://finoragroup.ae%{REQUEST_URI} [L,R=301]
+
+# www → non-www for production
+RewriteCond %{HTTP_HOST} ^www\.finoragroup\.ae$ [NC]
+RewriteRule ^ https://finoragroup.ae%{REQUEST_URI} [L,R=301]
+
+# Block storage (enquiry logs) directory
+RewriteRule ^storage/ - [F,L]
+
+# Remove .php extension from top-level pages
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^([^/]+)/?$ $1.php [L]
+
+# Blog slug → blog/post.php
+RewriteRule ^blog/([a-z0-9-]+)/?$ blog/post.php?slug=$1 [L,QSA]
+
+# Service slug → services/<slug>.php
+RewriteRule ^services/([a-z0-9-]+)/?$ services/$1.php [L,QSA]
+
+# ------------------------------------------------------------------
+# Security headers (Apache 2.4 — mod_headers)
+# ------------------------------------------------------------------
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+</IfModule>
+
+# ------------------------------------------------------------------
+# Gzip compression
+# ------------------------------------------------------------------
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json
+</IfModule>
+
+# ------------------------------------------------------------------
+# Browser caching
+# ------------------------------------------------------------------
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType image/webp              "access plus 1 year"
+    ExpiresByType image/jpeg              "access plus 1 year"
+    ExpiresByType image/png               "access plus 1 year"
+    ExpiresByType image/x-icon            "access plus 1 year"
+    ExpiresByType text/css                "access plus 1 month"
+    ExpiresByType application/javascript  "access plus 1 month"
+    ExpiresByType font/woff2              "access plus 1 year"
+    ExpiresByType font/woff               "access plus 1 year"
+    ExpiresByType text/html               "access plus 1 hour"
+</IfModule>
+
+# ------------------------------------------------------------------
+# Block direct browser access to PHP include files
+# Apache 2.4 syntax — Require (replaces old Order/Allow/Deny)
+# ------------------------------------------------------------------
+<FilesMatch "^(functions|meta|header|footer|nav|blog-data)\.php$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 56" width="224" height="56" role="img" aria-label="Finoragroup Commercial Brokers">
+  <title>Finoragroup — Commercial Brokers</title>
+  <defs>
+    <linearGradient id="badgeGradW" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#0A2558"/>
+      <stop offset="100%" stop-color="#1565C0"/>
+    </linearGradient>
+    <linearGradient id="barGradW" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Badge background -->
+  <rect x="1" y="5" width="46" height="46" rx="11" fill="url(#badgeGradW)"/>
+  <!-- Subtle top gloss -->
+  <rect x="2" y="6" width="44" height="20" rx="10" fill="rgba(255,255,255,0.10)"/>
+  <!-- Subtle outer glow ring for visibility on dark backgrounds -->
+  <rect x="1" y="5" width="46" height="46" rx="11" fill="none"
+        stroke="rgba(255,255,255,0.20)" stroke-width="1.5"/>
+
+  <!-- Ascending bar chart mark -->
+  <rect x="10" y="34" width="7" height="11" rx="2" fill="rgba(255,255,255,0.35)"/>
+  <rect x="20" y="26" width="7" height="19" rx="2" fill="rgba(255,255,255,0.65)"/>
+  <rect x="30" y="18" width="7" height="27" rx="2" fill="url(#barGradW)"/>
+
+  <!-- Upward arrow above tallest bar -->
+  <polygon points="33.5,12  38,19  29,19" fill="rgba(255,255,255,0.85)"/>
+
+  <!-- Wordmark — white on dark -->
+  <text x="59" y="27"
+        font-family="Poppins, system-ui, -apple-system, sans-serif"
+        font-weight="700"
+        font-size="18"
+        fill="#ffffff"
+        letter-spacing="-0.3">Finora<tspan fill="rgba(255,255,255,0.75)">group</tspan></text>
+
+  <!-- Tagline -->
+  <text x="60" y="42"
+        font-family="Poppins, system-ui, -apple-system, sans-serif"
+        font-weight="600"
+        font-size="9.5"
+        fill="rgba(255,255,255,0.55)"
+        letter-spacing="2">COMMERCIAL BROKERS</text>
+</svg>
