@@ -39,7 +39,7 @@ include 'includes/header.php';
     <div class="container-xl">
       <div class="row g-5 align-items-center">
         <div class="col-lg-6">
-          <span class="section-eyebrow">Who We Are</span>
+          <span class="section-eyebrow">Who We Are..</span>
           <h2 class="section-title">A Decade of Financial Expertise in the UAE</h2>
           <p style="color:var(--text-muted);line-height:1.8">
             Finoragroup is a UAE-licensed financial advisory and services firm with over 15 years of experience helping individuals and businesses navigate the UAE's banking and finance landscape.
